@@ -1,0 +1,9 @@
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+python-multipart==0.0.17
+ebooklib==0.18
+beautifulsoup4==4.12.3
+chromadb==0.5.23
+httpx==0.28.1
+aiosqlite==0.20.0
+sentence-transformers==3.3.1
